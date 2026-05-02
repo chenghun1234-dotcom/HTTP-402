@@ -1,0 +1,13 @@
+{
+  "name": "xrp-agent-tollgate",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "xrpl": "^4.2.5"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}

@@ -1,0 +1,13 @@
+name = "xrp-agent-tollgate"
+main = "src/index.js"
+compatibility_date = "2026-05-02"
+
+[[kv_namespaces]]
+binding = "PAYMENT_CACHE"
+id = "replace-with-your-kv-namespace-id"
+
+[vars]
+XRP_RPC_URL = "https://s1.ripple.com:51234/"
+XRP_DESTINATION = "rYOUR_XRP_WALLET_ADDRESS"
+PRICE_DROPS = "1000"
+CHALLENGE_TTL_SECONDS = "90"
